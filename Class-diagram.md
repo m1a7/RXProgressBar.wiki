@@ -62,6 +62,22 @@
 
 ### Child-Objects-Layer
 
-"Child Objects Layer" - 
-[Читать подробнее о Child-Objects-Layer](https://github.com/m1a7/RXProgressBar/wiki/Child-Objects-Layer)
+"Child Objects Layer" - Тут реализованы объекты (Cell/ViewModel/Model) всех трех направлений. Для Begin/Middle/End уровня.
 
+<br>[Читать подробнее о Child-Objects-Layer](https://github.com/m1a7/RXProgressBar/wiki/Child-Objects-Layer)
+
+| Objects | Description |
+| --- | --- |
+|   RXBeginCell     |    ![alt text](https://raw.githubusercontent.com/m1a7/RXProgressBar/master/Documentation/ImagesForWiki/RXBeginCell-Desc.png) |
+|  RXBeginViewModelCell    |     ViewModel for RXBeginCell   |
+|  RXBeginCellModel    |     Model for   RXBeginCell  |
+|  RXMiddleCell    |    ![alt text](https://raw.githubusercontent.com/m1a7/RXProgressBar/master/Documentation/ImagesForWiki/RXMiddleCell-Desc.png)     |
+|  RXMiddleViewModelCell     |    ViewModel for RXMiddleCell    |
+|  RXMiddleCellModel   |    Model for   RXMiddleCell       |
+|  RXEndCell    |    ![alt text](https://raw.githubusercontent.com/m1a7/RXProgressBar/master/Documentation/ImagesForWiki/RXEndCell-Desc.png)     |
+|  RXEndViewModelCell     |    ViewModel for RXEndCell    |
+|  RXEndCellModel   |    Model for   RXEndCell       |
+
+<br>
+=====================================================================
+<br>
