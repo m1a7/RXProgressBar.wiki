@@ -15,5 +15,5 @@ RXProgressBar -is the only library for ios that implements functionality similar
 
 - [RXCollectionPB](https://github.com/m1a7/RXProgressBar/wiki/RXCollectionPB)
 - [RXUIConfig]()
-- [RXProgressBar]()
+- [RXProgressBar](https://github.com/m1a7/RXProgressBar/wiki/RXProgressBar)
 - [Practical Usage Example]()
