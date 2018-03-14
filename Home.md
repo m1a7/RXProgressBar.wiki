@@ -8,7 +8,7 @@ RXProgressBar -is the only library for ios that implements functionality similar
 
 ## Table of Contents
 
-- [Class diagram](http://github.com)
+- [Class diagram](https://github.com/m1a7/RXProgressBar/wiki/Class-diagram)
 - [Practical Usage Example]()
 - [RXCollectionPB]()
 - [RXUIConfig]()
