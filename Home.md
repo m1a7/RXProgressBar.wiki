@@ -14,6 +14,6 @@ RXProgressBar -is the only library for ios that implements functionality similar
 - [Child  Objects Layer](https://github.com/m1a7/RXProgressBar/wiki/Child-Objects-Layer)
 
 - [RXCollectionPB](https://github.com/m1a7/RXProgressBar/wiki/RXCollectionPB)
-- [RXUIConfig]()
+- [RXUIConfig](https://github.com/m1a7/RXProgressBar/wiki/RXUIConfig)
 - [RXProgressBar](https://github.com/m1a7/RXProgressBar/wiki/RXProgressBar)
 - [Practical Usage Example]()
