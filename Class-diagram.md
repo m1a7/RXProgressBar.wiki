@@ -1,3 +1,6 @@
+<br>
+<br>
+
 [Watch scheme on full screen](https://raw.githubusercontent.com/m1a7/RXProgressBar/master/Documentation/FinalDiagram-Full-Resolution.png)
 ![](https://raw.githubusercontent.com/m1a7/RXProgressBar/master/Documentation/FinalDiagram-Full-Resolution.png)
 
@@ -5,9 +8,10 @@
 - [General](#general)
 - [Protocol-Layer](#Protocol-Layer)
 - [Parent-Objects-Layer](#Parent-Objects-Layer)
+- [Child-Objects-Layer](#Child-Objects-Layer)
 
 <br>
-===========================================================================================
+=====================================================================
 <br>
 
 
@@ -15,7 +19,7 @@
 
 
 <br>
-===========================================================================================
+=====================================================================
 <br>
 
 
@@ -35,7 +39,7 @@
 <br>
 
 <br>
-===========================================================================================
+=====================================================================
 <br>
 
 
@@ -50,3 +54,14 @@
 | RXBaseCell : UITableViewCell < RXBaseCellProtocol >      |   Базовый класс для RXBeginCell/RXMiddleCell/RXEndCell.    |
 | RXBaseViewModelCell: NSObject < RXBaseViewModelCellProtocol>     |     Базовый класс для  RXBeginViewModelCell/RXMiddleViewModelCell/RXEndViewModelCell. Содержит ссылки на RXProgressBar, методы удаления, проверки статуса ячейки, свойства высоты и ширины под которые были сделаны расчеты. и т.Д.    |
 | RXBaseCellModel: NSObject < RXBaseCellModelProtocol >     |  Базовый класс для RXBeginCellModel/RXMiddleCellModel/RXEndCellModel. В данный момент не хранят никаких данных. Но это сделано на будущие..      |
+
+
+<br>
+=====================================================================
+<br>
+
+### Child-Objects-Layer
+
+"Child Objects Layer" - 
+[Читать подробнее о Child-Objects-Layer](https://github.com/m1a7/RXProgressBar/wiki/Child-Objects-Layer)
+
