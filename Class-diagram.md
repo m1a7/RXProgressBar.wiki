@@ -26,16 +26,16 @@
 
 ### Protocol-Layer <br>
 
-"Protocol Layer" -  Содержит в себе несколько протоколов. В дальнейшем мы будем указывать их везде. Что бы не писать в аргументах точные имена классов. 
+"Protocol Layer" -  Contains several protocols. In the future we'll provide them everywhere. That would not write the arguments to the exact class names.
 
-[Читать подробнее о Protocol-Layer](https://github.com/m1a7/RXProgressBar/wiki/Protocols-Layer)
+[Read more about Protocol-Layer](https://github.com/m1a7/RXProgressBar/wiki/Protocols-Layer)
 
 
 | Protocols | Description |
 | --- | --- |
-|  RXBaseCellProtocol     | Данный протокол реализуют все ячейки RXProgressBar       |
-|  RXBaseViewModelCellProtocol    | Данный протокол реализуют все ViewModel RXProgressbar       |
-|  RXBaseCellModelProtocol    |     Данный протокол реализуют все модели ячеек  RXProgressBar  |
+|  RXBaseCellProtocol     |This Protocol implements all cells RXProgressBar       |
+|  RXBaseViewModelCellProtocol    | This Protocol is implemented by all RXProgressbar's ViewModel      |
+|  RXBaseCellModelProtocol    |     This Protocol is implemented by all RXProgressBar's model cells   |
 <br>
 
 <br>
@@ -45,15 +45,15 @@
 
 ### Parent-Objects-Layer <br>
 
-"Parent Objects Layer" - Здесь реализованы базовые объекты для ячеек/viewmodel/моделей. От которых будет происходить наследование. В них реализованы самые основные методы и свойства.
+"Parent Objects Layer" -Here provided with the basic objects for cells/viewmodel/models. Which will be the inheritance. They implement the most basic methods and properties.
 
-<br>[Читать подробнее о Parent Objects Layer](https://github.com/m1a7/RXProgressBar/wiki/Parent-Objects-Layer)
+<br>[Read more about Parent Objects Layer](https://github.com/m1a7/RXProgressBar/wiki/Parent-Objects-Layer)
 
 | Methods or Properties | Description |
 | --- | --- |
-| RXBaseCell : UITableViewCell < RXBaseCellProtocol >      |   Базовый класс для RXBeginCell/RXMiddleCell/RXEndCell.    |
-| RXBaseViewModelCell: NSObject < RXBaseViewModelCellProtocol>     |     Базовый класс для  RXBeginViewModelCell/RXMiddleViewModelCell/RXEndViewModelCell. Содержит ссылки на RXProgressBar, методы удаления, проверки статуса ячейки, свойства высоты и ширины под которые были сделаны расчеты. и т.Д.    |
-| RXBaseCellModel: NSObject < RXBaseCellModelProtocol >     |  Базовый класс для RXBeginCellModel/RXMiddleCellModel/RXEndCellModel. В данный момент не хранят никаких данных. Но это сделано на будущие..      |
+| RXBaseCell : UITableViewCell < RXBaseCellProtocol >      | Basic class for RXBeginCell/RXMiddleCell/RXEndCell.    |
+| RXBaseViewModelCell: NSObject < RXBaseViewModelCellProtocol>     | Basic class for  RXBeginViewModelCell/RXMiddleViewModelCell/RXEndViewModelCell. Has reference on RXProgressBar, remove methods, check cell's status, height and width properties under which calculations were made. etc.    |
+| RXBaseCellModel: NSObject < RXBaseCellModelProtocol >     |Basic class for RXBeginCellModel/RXMiddleCellModel/RXEndCellModel. No data is currently stored. But this is done for the future... |
 
 
 <br>
@@ -62,9 +62,10 @@
 
 ### Child-Objects-Layer
 
-"Child Objects Layer" - Тут реализованы объекты (Cell/ViewModel/Model) всех трех направлений. Для Begin/Middle/End уровня.
+"Child Objects Layer" - Objects are implemented here
+(Cell/ViewModel/Model) all three directions. For Begin/Middle/End level.
 
-<br>[Читать подробнее о Child-Objects-Layer](https://github.com/m1a7/RXProgressBar/wiki/Child-Objects-Layer)
+<br>[Read more about Child-Objects-Layer](https://github.com/m1a7/RXProgressBar/wiki/Child-Objects-Layer)
 
 | Objects | Description |
 | --- | --- |
